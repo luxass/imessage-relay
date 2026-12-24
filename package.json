@@ -1,7 +1,7 @@
 {
   "name": "imessage-relay",
   "private": true,
-  "packageManager": "pnpm@12.10.0",
+  "packageManager": "pnpm@12.30.1",
   "engines": {
     "node": ">=22.12.0"
   },

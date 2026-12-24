@@ -16,14 +16,14 @@ catalogMode: prefer
 
 catalogs:
   astro:
-    "@astrojs/starlight": "0.42.0"
-    "astro": "7.4.7"
+    "@astrojs/starlight": "0.43.3"
+    "astro": "7.5.2"
   tooling:
-    "@astrojs/check": "0.9.10"
-    "@tailwindcss/vite": "4.3.3"
-    "tailwindcss": "4.3.3"
+    "@astrojs/check": "0.9.12"
+    "@tailwindcss/vite": "4.3.5"
+    "tailwindcss": "4.3.5"
     "typescript": "6.0.3"
-    "wrangler": "4.129.0"
+    "wrangler": "4.176.0"
 
 overrides:
   "chokidar": "5.0.0"
